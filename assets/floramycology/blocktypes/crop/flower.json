@@ -1,0 +1,74 @@
+{
+  "code": "crop",
+  "class": "BlockCrop",
+  "behaviors": [{ "name": "Unstable" }],
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "catmint", "forgetmenot", "edelweiss", "heather", "horsetail",
+        "orangemallow", "wilddaisy", "westerngorse", "cowparsley", "goldenpoppy",
+        "lilyofthevalley", "lupine-blue", "lupine-orange", "lupine-purple", "lupine-red",
+        "lupine-white", "woad", "cornflower"
+      ]
+    },
+    { "code": "stage", "states": ["1", "2", "3", "4"] }
+  ],
+  "creativeinventory": { "plants": ["*-1"] },
+  "renderpass": "OpaqueNoCull",
+  "blockmaterial": "Plant",
+  "shape": { "base": "block/plant/crop/default*" },
+  "texturesByType": {
+    "*-catmint-4":      { "crop": { "base": "block/plant/flower/petal/catmint" } },
+    "*-lupine-blue-4":  { "crop": { "base": "block/plant/flower/petal/lupine/blue1-a" } },
+    "*-lupine-orange-4":{ "crop": { "base": "block/plant/flower/petal/lupine/orange1-a" } },
+    "*-lupine-purple-4":{ "crop": { "base": "block/plant/flower/petal/lupine/purple1-a" } },
+    "*-lupine-red-4":   { "crop": { "base": "block/plant/flower/petal/lupine/red1-a" } },
+    "*-lupine-white-4": { "crop": { "base": "block/plant/flower/petal/lupine/white1-a" } },
+    "*-4": { "crop": { "base": "block/plant/flower/petal/{type}1" } },
+    "*":   { "crop": { "base": "block/plant/crop/flax/normal{stage}" } }
+  },
+  "attributes": {
+    "tickGrowthProbability": 0.05,
+    "sitHeight": 0.4,
+    "handbook": { "include": true }
+  },
+  "sideopaque": { "all": false },
+  "sidesolid": { "all": false },
+  "replaceable": 3000,
+  "lightAbsorption": 0,
+  "resistance": 0.5,
+  "sounds": {
+    "place": "block/plant",
+    "break": "block/plant",
+    "hit": "block/plant"
+  },
+  "rainPermeable": false,
+  "dropsByType": {
+    "*-4": [
+      { "type": "block", "code": "game:flower-{type}-free", "quantity": { "avg": 1 } },
+      { "type": "item",  "code": "floramycology:seeds-{type}", "quantity": { "avg": 1.1 } }
+    ],
+    "*-3": [
+      { "type": "block", "code": "game:flower-{type}-free", "quantity": { "avg": 0.7 } },
+      { "type": "item",  "code": "floramycology:seeds-{type}", "quantity": { "avg": 0.9 } }
+    ],
+    "*": [
+      { "type": "item", "code": "floramycology:seeds-{type}", "quantity": { "avg": 0.7 } }
+    ]
+  },
+  "cropProps": {
+    "requiredNutrient": "N",
+    "nutrientConsumption": 22.0,
+    "growthStages": 4,
+    "totalGrowthMonths": 0.75,
+    "coldDamageBelow": -5.0,
+    "damageGrowthStuntMul": 0.5,
+    "heatDamageAbove": 40
+  },
+  "collisionbox": null,
+  "selectionbox": { "x1": 0.0625, "y1": 0, "z1": 0.0625, "x2": 0.9375, "y2": 0.5, "z2": 0.9375 },
+  "materialDensity": 200,
+  "combustibleProps": { "burnTemperature": 600, "burnDuration": 10 },
+  "frostable": true
+}

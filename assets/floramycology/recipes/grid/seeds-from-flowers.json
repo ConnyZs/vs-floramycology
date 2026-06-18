@@ -1,0 +1,22 @@
+[
+  {
+    "ingredientPattern": "FFF",
+    "ingredients": {
+      "F": {
+        "type": "block",
+        "code": "game:flower-*-free",
+        "name": "flower",
+        "allowedVariants": [
+          "catmint", "forgetmenot", "edelweiss", "heather", "horsetail",
+          "orangemallow", "wilddaisy", "westerngorse", "cowparsley", "goldenpoppy",
+          "lilyofthevalley", "lupine-blue", "lupine-orange", "lupine-purple", "lupine-red",
+          "lupine-white", "woad", "cornflower"
+        ]
+      }
+    },
+    "shapeless": true,
+    "width": 3,
+    "height": 1,
+    "output": { "type": "item", "code": "floramycology:seeds-{flower}", "quantity": 1 }
+  }
+]

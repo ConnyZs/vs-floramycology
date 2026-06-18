@@ -1,0 +1,20 @@
+[
+  {
+    "ingredientPattern": "MMM",
+    "ingredients": {
+      "M": {
+        "type": "block",
+        "code": "game:mushroom-*-normal",
+        "name": "mushroom",
+        "allowedVariants": [
+          "fieldmushroom", "chanterelle", "kingbolete", "puffball",
+          "devilbolete", "laughingjim", "shiitake", "reishi"
+        ]
+      }
+    },
+    "shapeless": true,
+    "width": 3,
+    "height": 1,
+    "output": { "type": "item", "code": "floramycology:seeds-{mushroom}", "quantity": 1 }
+  }
+]

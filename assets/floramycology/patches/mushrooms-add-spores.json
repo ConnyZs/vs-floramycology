@@ -1,0 +1,43 @@
+[
+  {
+    "enabled": true,
+    "side": "server",
+    "op": "addmerge",
+    "file": "game:blocktypes/plant/mushroom.json",
+    "path": "/dropsByType",
+    "value": {
+      "mushroom-fieldmushroom-normal": [
+        { "type": "block", "code": "game:mushroom-fieldmushroom-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-fieldmushroom", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-chanterelle-normal": [
+        { "type": "block", "code": "game:mushroom-chanterelle-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-chanterelle", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-kingbolete-normal": [
+        { "type": "block", "code": "game:mushroom-kingbolete-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-kingbolete", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-puffball-normal": [
+        { "type": "block", "code": "game:mushroom-puffball-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-puffball", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-devilbolete-normal": [
+        { "type": "block", "code": "game:mushroom-devilbolete-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-devilbolete", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-laughingjim-normal": [
+        { "type": "block", "code": "game:mushroom-laughingjim-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-laughingjim", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-shiitake-normal": [
+        { "type": "block", "code": "game:mushroom-shiitake-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-shiitake", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-reishi-normal": [
+        { "type": "block", "code": "game:mushroom-reishi-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-reishi", "quantity": { "avg": 0.1 } }
+      ]
+    }
+  }
+]

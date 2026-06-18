@@ -1,0 +1,11 @@
+{
+  "type": "content",
+  "modid": "floramycology",
+  "name": "Flowers & Mushrooms Cultivation",
+  "description": "Cultivate alchemy flowers and mushrooms in garden beds. Harvest wild plants for a chance at seeds/spores, or craft them from surplus. Compatible with Vintage Story 1.22.3.",
+  "authors": ["ConnyZs"],
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.22.3"
+  }
+}

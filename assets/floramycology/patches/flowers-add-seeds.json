@@ -1,0 +1,83 @@
+[
+  {
+    "enabled": true,
+    "side": "server",
+    "op": "addmerge",
+    "file": "game:blocktypes/plant/flower.json",
+    "path": "/dropsByType",
+    "value": {
+      "flower-catmint-free": [
+        { "type": "block", "code": "game:flower-catmint-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-catmint", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-forgetmenot-free": [
+        { "type": "block", "code": "game:flower-forgetmenot-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-forgetmenot", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-edelweiss-free": [
+        { "type": "block", "code": "game:flower-edelweiss-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-edelweiss", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-heather-free": [
+        { "type": "block", "code": "game:flower-heather-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-heather", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-horsetail-free": [
+        { "type": "block", "code": "game:flower-horsetail-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-horsetail", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-orangemallow-free": [
+        { "type": "block", "code": "game:flower-orangemallow-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-orangemallow", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-wilddaisy-free": [
+        { "type": "block", "code": "game:flower-wilddaisy-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-wilddaisy", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-westerngorse-free": [
+        { "type": "block", "code": "game:flower-westerngorse-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-westerngorse", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-cowparsley-free": [
+        { "type": "block", "code": "game:flower-cowparsley-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-cowparsley", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-goldenpoppy-free": [
+        { "type": "block", "code": "game:flower-goldenpoppy-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-goldenpoppy", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lilyofthevalley-free": [
+        { "type": "block", "code": "game:flower-lilyofthevalley-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lilyofthevalley", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lupine-blue-free": [
+        { "type": "block", "code": "game:flower-lupine-blue-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lupine-blue", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lupine-orange-free": [
+        { "type": "block", "code": "game:flower-lupine-orange-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lupine-orange", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lupine-purple-free": [
+        { "type": "block", "code": "game:flower-lupine-purple-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lupine-purple", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lupine-red-free": [
+        { "type": "block", "code": "game:flower-lupine-red-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lupine-red", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-lupine-white-free": [
+        { "type": "block", "code": "game:flower-lupine-white-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lupine-white", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-woad-free": [
+        { "type": "block", "code": "game:flower-woad-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-woad", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-cornflower-free": [
+        { "type": "block", "code": "game:flower-cornflower-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-cornflower", "quantity": { "avg": 0.12 } }
+      ]
+    }
+  }
+]
