@@ -9,7 +9,8 @@
         "catmint", "forgetmenot", "edelweiss", "heather", "horsetail",
         "orangemallow", "wilddaisy", "westerngorse", "cowparsley", "goldenpoppy",
         "lilyofthevalley", "lupine-blue", "lupine-orange", "lupine-purple", "lupine-red",
-        "lupine-white", "woad", "cornflower"
+        "lupine-white", "woad", "cornflower",
+        "bluebell", "ghostpipewhite", "ghostpipepink", "ghostpipered", "daffodil", "mugwort", "redtopgrass"
       ]
     },
     { "code": "stage", "states": ["1", "2", "3", "4"] }
@@ -17,16 +18,22 @@
   "creativeinventory": { "plants": ["*-1"] },
   "renderpass": "OpaqueNoCull",
   "blockmaterial": "Plant",
-  "shape": { "base": "block/plant/crop/default*" },
+  "shape": { "base": "game:block/plant/crop/default*" },
   "texturesByType": {
-    "*-catmint-4":      { "crop": { "base": "block/plant/flower/petal/catmint" } },
-    "*-lupine-blue-4":  { "crop": { "base": "block/plant/flower/petal/lupine/blue1-a" } },
-    "*-lupine-orange-4":{ "crop": { "base": "block/plant/flower/petal/lupine/orange1-a" } },
-    "*-lupine-purple-4":{ "crop": { "base": "block/plant/flower/petal/lupine/purple1-a" } },
-    "*-lupine-red-4":   { "crop": { "base": "block/plant/flower/petal/lupine/red1-a" } },
-    "*-lupine-white-4": { "crop": { "base": "block/plant/flower/petal/lupine/white1-a" } },
-    "*-4": { "crop": { "base": "block/plant/flower/petal/{type}1" } },
-    "*":   { "crop": { "base": "block/plant/crop/flax/normal{stage}" } }
+    "*-catmint-4":        { "crop": { "base": "game:block/plant/flower/petal/catmint" } },
+    "*-lupine-blue-4":    { "crop": { "base": "game:block/plant/flower/petal/lupine/blue1-a" } },
+    "*-lupine-orange-4":  { "crop": { "base": "game:block/plant/flower/petal/lupine/orange1-a" } },
+    "*-lupine-purple-4":  { "crop": { "base": "game:block/plant/flower/petal/lupine/purple1-a" } },
+    "*-lupine-red-4":     { "crop": { "base": "game:block/plant/flower/petal/lupine/red1-a" } },
+    "*-lupine-white-4":   { "crop": { "base": "game:block/plant/flower/petal/lupine/white1-a" } },
+    "*-bluebell-4":       { "crop": { "base": "game:block/plant/flower/petal/bluebell1" } },
+    "*-ghostpipewhite-4": { "crop": { "base": "game:block/plant/flower/petal/ghostpipewhite1" } },
+    "*-ghostpipepink-4":  { "crop": { "base": "game:block/plant/flower/petal/ghostpipepink1" } },
+    "*-ghostpipered-4":   { "crop": { "base": "game:block/plant/flower/petal/ghostpipered1" } },
+    "*-daffodil-4":       { "crop": { "base": "game:block/plant/flower/petal/daffodil1" } },
+    "*-mugwort-4":        { "crop": { "base": "game:block/plant/flower/petal/mugwort1" } },
+    "*-4": { "crop": { "base": "game:block/plant/flower/petal/{type}1" } },
+    "*":   { "crop": { "base": "game:block/plant/crop/flax/normal{stage}" } }
   },
   "attributes": {
     "tickGrowthProbability": 0.05,
@@ -39,9 +46,9 @@
   "lightAbsorption": 0,
   "resistance": 0.5,
   "sounds": {
-    "place": "block/plant",
-    "break": "block/plant",
-    "hit": "block/plant"
+    "place": "game:block/plant",
+    "break": "game:block/plant",
+    "hit": "game:block/plant"
   },
   "rainPermeable": false,
   "dropsByType": {

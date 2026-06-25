@@ -77,6 +77,34 @@
       "flower-cornflower-free": [
         { "type": "block", "code": "game:flower-cornflower-free", "quantity": { "avg": 1 } },
         { "type": "item", "code": "floramycology:seeds-cornflower", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-bluebell-free": [
+        { "type": "block", "code": "game:flower-bluebell-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-bluebell", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-ghostpipewhite-free": [
+        { "type": "block", "code": "game:flower-ghostpipewhite-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-ghostpipewhite", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-ghostpipepink-free": [
+        { "type": "block", "code": "game:flower-ghostpipepink-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-ghostpipepink", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-ghostpipered-free": [
+        { "type": "block", "code": "game:flower-ghostpipered-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-ghostpipered", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-daffodil-free": [
+        { "type": "block", "code": "game:flower-daffodil-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-daffodil", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-mugwort-free": [
+        { "type": "block", "code": "game:flower-mugwort-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-mugwort", "quantity": { "avg": 0.12 } }
+      ],
+      "flower-redtopgrass-free": [
+        { "type": "block", "code": "game:flower-redtopgrass-free", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-redtopgrass", "quantity": { "avg": 0.12 } }
       ]
     }
   }

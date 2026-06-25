@@ -21,14 +21,20 @@
         "orangemallow", "wilddaisy", "westerngorse", "cowparsley", "goldenpoppy",
         "lilyofthevalley", "lupine-blue", "lupine-orange", "lupine-purple", "lupine-red",
         "lupine-white", "woad", "cornflower",
-        "fieldmushroom", "chanterelle", "kingbolete", "puffball",
-        "devilbolete", "laughingjim", "shiitake", "reishi"
+        "bluebell", "ghostpipewhite", "ghostpipepink", "ghostpipered", "daffodil", "mugwort", "redtopgrass",
+        "fieldmushroom", "chanterelle", "kingbolete", "puffball", "devilbolete", "laughingjim",
+        "flyagaric",
+        "almondmushroom", "bitterbolete", "blacktrumpet", "commonmorel", "deathcap", "devilstooth",
+        "earthball", "elfinsaddle", "golddropmilkcap", "greencrackedrussula", "indigomilkcap",
+        "jackolantern", "lobster", "orangeoakbolete", "paddystraw", "redwinecap", "saffronmilkcap",
+        "violetwebcap", "witchhat", "bluemeanie", "foolsconecap", "goldcap", "honeymushroom",
+        "libertycap", "sickener", "wavycap"
       ]
     }
   ],
-  "shape": { "base": "item/resource/seeds/seedbag" },
+  "shape": { "base": "game:item/resource/seeds/seedbag" },
   "textures": {
-    "seed": { "base": "item/resource/seeds/flax" }
+    "seed": { "base": "item/seeds/{type}" }
   },
   "attributes": {
     "cropBlockCode": "floramycology:crop-{type}-1"

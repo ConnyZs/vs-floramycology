@@ -30,13 +30,113 @@
         { "type": "block", "code": "game:mushroom-laughingjim-normal", "quantity": { "avg": 1 } },
         { "type": "item", "code": "floramycology:seeds-laughingjim", "quantity": { "avg": 0.1 } }
       ],
-      "mushroom-shiitake-normal": [
-        { "type": "block", "code": "game:mushroom-shiitake-normal", "quantity": { "avg": 1 } },
-        { "type": "item", "code": "floramycology:seeds-shiitake", "quantity": { "avg": 0.1 } }
+      "mushroom-flyagaric-normal": [
+        { "type": "block", "code": "game:mushroom-flyagaric-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-flyagaric", "quantity": { "avg": 0.1 } }
       ],
-      "mushroom-reishi-normal": [
-        { "type": "block", "code": "game:mushroom-reishi-normal", "quantity": { "avg": 1 } },
-        { "type": "item", "code": "floramycology:seeds-reishi", "quantity": { "avg": 0.1 } }
+      "mushroom-almondmushroom-normal": [
+        { "type": "block", "code": "game:mushroom-almondmushroom-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-almondmushroom", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-bitterbolete-normal": [
+        { "type": "block", "code": "game:mushroom-bitterbolete-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-bitterbolete", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-blacktrumpet-normal": [
+        { "type": "block", "code": "game:mushroom-blacktrumpet-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-blacktrumpet", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-commonmorel-normal": [
+        { "type": "block", "code": "game:mushroom-commonmorel-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-commonmorel", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-deathcap-normal": [
+        { "type": "block", "code": "game:mushroom-deathcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-deathcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-devilstooth-normal": [
+        { "type": "block", "code": "game:mushroom-devilstooth-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-devilstooth", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-earthball-normal": [
+        { "type": "block", "code": "game:mushroom-earthball-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-earthball", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-elfinsaddle-normal": [
+        { "type": "block", "code": "game:mushroom-elfinsaddle-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-elfinsaddle", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-golddropmilkcap-normal": [
+        { "type": "block", "code": "game:mushroom-golddropmilkcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-golddropmilkcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-greencrackedrussula-normal": [
+        { "type": "block", "code": "game:mushroom-greencrackedrussula-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-greencrackedrussula", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-indigomilkcap-normal": [
+        { "type": "block", "code": "game:mushroom-indigomilkcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-indigomilkcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-jackolantern-normal": [
+        { "type": "block", "code": "game:mushroom-jackolantern-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-jackolantern", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-lobster-normal": [
+        { "type": "block", "code": "game:mushroom-lobster-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-lobster", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-orangeoakbolete-normal": [
+        { "type": "block", "code": "game:mushroom-orangeoakbolete-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-orangeoakbolete", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-paddystraw-normal": [
+        { "type": "block", "code": "game:mushroom-paddystraw-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-paddystraw", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-redwinecap-normal": [
+        { "type": "block", "code": "game:mushroom-redwinecap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-redwinecap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-saffronmilkcap-normal": [
+        { "type": "block", "code": "game:mushroom-saffronmilkcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-saffronmilkcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-violetwebcap-normal": [
+        { "type": "block", "code": "game:mushroom-violetwebcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-violetwebcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-witchhat-normal": [
+        { "type": "block", "code": "game:mushroom-witchhat-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-witchhat", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-bluemeanie-normal": [
+        { "type": "block", "code": "game:mushroom-bluemeanie-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-bluemeanie", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-foolsconecap-normal": [
+        { "type": "block", "code": "game:mushroom-foolsconecap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-foolsconecap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-goldcap-normal": [
+        { "type": "block", "code": "game:mushroom-goldcap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-goldcap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-honeymushroom-normal": [
+        { "type": "block", "code": "game:mushroom-honeymushroom-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-honeymushroom", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-libertycap-normal": [
+        { "type": "block", "code": "game:mushroom-libertycap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-libertycap", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-sickener-normal": [
+        { "type": "block", "code": "game:mushroom-sickener-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-sickener", "quantity": { "avg": 0.1 } }
+      ],
+      "mushroom-wavycap-normal": [
+        { "type": "block", "code": "game:mushroom-wavycap-normal", "quantity": { "avg": 1 } },
+        { "type": "item", "code": "floramycology:seeds-wavycap", "quantity": { "avg": 0.1 } }
       ]
     }
   }

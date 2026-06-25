@@ -7,8 +7,13 @@
         "code": "game:mushroom-*-normal",
         "name": "mushroom",
         "allowedVariants": [
-          "fieldmushroom", "chanterelle", "kingbolete", "puffball",
-          "devilbolete", "laughingjim", "shiitake", "reishi"
+          "fieldmushroom", "chanterelle", "kingbolete", "puffball", "devilbolete", "laughingjim",
+          "flyagaric",
+          "almondmushroom", "bitterbolete", "blacktrumpet", "commonmorel", "deathcap", "devilstooth",
+          "earthball", "elfinsaddle", "golddropmilkcap", "greencrackedrussula", "indigomilkcap",
+          "jackolantern", "lobster", "orangeoakbolete", "paddystraw", "redwinecap", "saffronmilkcap",
+          "violetwebcap", "witchhat", "bluemeanie", "foolsconecap", "goldcap", "honeymushroom",
+          "libertycap", "sickener", "wavycap"
         ]
       }
     },
